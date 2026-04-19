@@ -1,0 +1,27 @@
+/* 1. Fix the background to cover the whole screen */
+html, body {
+  background: linear-gradient(to bottom right, #F4F6F9 0%, #FAF6F0 100%) !important;
+  background-attachment: fixed !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+}
+
+/* 2. Remove the vertical line between image and text */
+.quarto-about-trestles .about-entity,
+.quarto-about-trestles .about-contents {
+  border: none !important;
+}
+
+/* 3. Make all containers transparent to show the gradient */
+#quarto-content, 
+.quarto-container, 
+.quarto-about-trestles,
+.nav-footer {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* 4. Ensure navbar is the correct dark blue */
+.navbar {
+  background-color: #2c3e50 !important;
+}

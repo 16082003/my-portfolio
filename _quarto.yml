@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Babitha Katari"
+  favicon: images/favicon.ico
+  
+  navbar:
+    logo: images/logo.png
+    background: "#2c3e50"
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects/final_year_project.qmd
+        text: Projects
+    right:
+      - icon: github
+        href: https://github.com/16082003
+        target: _blank
+      - text: "CV"
+        href: CV/Babitha_CV.pdf
+        target: _blank
+
+  page-footer: 
+    left: "© 2026 Babitha Katari"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.scss

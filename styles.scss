@@ -1,0 +1,39 @@
+/*-- scss: defaults --*/
+
+/*-- scss: rules --*/
+
+/* 1. The Ultimate Fix: Create a fixed background layer completely behind the website */
+body::before {
+  content: "";
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background: linear-gradient(to bottom right, #F4F6F9 0%, #E8EDF2 100%) !important;
+  z-index: -1 !important; 
+}
+
+/* 2. Make ALL Quarto containers completely transparent so the background shows through */
+html, body, #quarto-content, .quarto-container, .quarto-about-trestles, main, .nav-footer, footer {
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* 3. Remove the vertical lines in the layout */
+.quarto-about-trestles .about-entity,
+.quarto-about-trestles .about-contents {
+  border: none !important;
+}
+/* Add spacing between buttons */
+.btn {
+  margin-right: 15px !important; /* Adds space to the right of each button */
+  margin-bottom: 10px !important; /* Adds space below in case they stack on mobile screens */
+}
+
+/* Make sure the last button doesn't have unnecessary extra space on the right */
+.btn:last-child {
+  margin-right: 0 !important;
+}

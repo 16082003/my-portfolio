@@ -1,0 +1,39 @@
+---
+title: "Babitha Katari"
+image: images/Babitha_Img.jpg
+about:
+  template: trestles
+  image-width: 18em
+  image-shape: round
+  links:
+    - icon: linkedin
+      href: https://www.linkedin.com/in/babitha-katari-2565aa208/
+    - icon: github
+      href: https://github.com/16082003
+    - icon: envelope
+      href: mailto:katari.babitha2@mail.dcu.ie
+---
+
+### Hello, I'm Babitha! 👋
+
+I am an **M.Sc. Business Analytics** student at Dublin City University and a motivated Software Engineer. I am passionate about transforming complex data into actionable business insights and building intelligent applications.
+
+<div class="d-flex flex-row gap-3">
+  <a href="projects/final_year_project.qmd" class="btn btn-primary">Explore My Projects</a>
+  <a href="CV/Babitha_CV.pdf" class="btn btn-outline-primary" target="_blank">Download My CV</a>
+</div>
+
+---
+
+## What I Do 🚀
+
+::: {layout-columns="3"}
+### 📊 Analytics
+Transforming complex datasets into clear, actionable insights to drive strategic decision-making.
+
+### 💻 Engineering
+Building robust, scalable applications and technical solutions to streamline business operations.
+
+### 🧠 AI & ML
+Developing intelligent predictive models to solve real-world problems.
+:::

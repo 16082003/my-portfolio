@@ -1,0 +1,42 @@
+---
+title: "About Me"
+---
+
+## Hello! 👋
+
+I am **Katari Babitha**, a motivated software engineer and an M.Sc. Business Analytics student at Dublin City University. I am dedicated to crafting innovative software solutions and continuously enhancing my technical proficiencies. 
+
+::: {.callout-note}
+## 🎓 Current Academic Status
+**M.Sc. Business Analytics** | Dublin City University, Ireland | Expected Sep 2026
+:::
+
+### 💼 Professional Experience
+Before my Master's program, I worked at **Sotiotech Pvt Ltd.** taking on dual responsibilities:
+
+* **ServiceNow Developer:** Specialized in designing ITSM solutions and automating workflows.
+* **HR & Digital Marketing Analyst:** Executed digital strategies and content creation to build brand awareness.
+
+### 🛠️ Technical Skills
+
+| Skill Category | Key Technologies |
+| :--- | :--- |
+| **Programming** | C, C++, Python, Java, JavaScript |
+| **Data & ML** | NumPy, Pandas, scikit-learn, SciPy |
+| **Tools & Databases** | Git, Azure, MySQL, ServiceNow |
+
+### 📊 Academic Interests
+
+As an M.Sc. Business Analytics student, my focus is on transforming complex data into actionable strategic insights. I am particularly passionate about:
+
+* **Predictive Analytics:** Leveraging historical data to forecast future market trends and consumer behaviours.
+* **Business Intelligence:** Designing intuitive dashboards and visualisations that help stakeholders make informed, data-driven decisions.
+* **Process Optimisation:** Finding ways to streamline operational workflows and improve business efficiency using advanced analytics.
+
+### 🚀 Career Progression
+
+| Timeframe | Academic / Professional Role | Institution / Company |
+|:---|:---|:---|
+| **May 2024** | B.Tech in Computer Science & Engineering | Dhanekula Institute of Engineering and Technology |
+| **Sep 2024 - 2025** | ServiceNow Developer & HR Analyst | Sotiotech Pvt Ltd. |
+| **Expected Sep 2026** | M.Sc. in Business Analytics | Dublin City University |
