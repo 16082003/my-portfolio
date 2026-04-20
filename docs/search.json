@@ -1,10 +1,38 @@
 [
   {
-    "objectID": "projects/project1.html",
-    "href": "projects/project1.html",
-    "title": "My Projects",
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection",
     "section": "",
-    "text": "Welcome to my portfolio of data analytics and software engineering projects.\n\n\n\n\n\n\n\n\n\n\n\n\nVisual Gestures Project\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Key Learnings\nThroughout this module, I have significantly expanded my technical skill set. I learned how to build and structure a professional web portfolio using Quarto, and how to seamlessly integrate executable Python code into my project pages.\nHere is a great overview from the creators of Quarto that summarizes the core concepts of this framework:\n\n\n\nChallenges Overcome\nOne of the main challenges I faced was navigating the deployment process and understanding how GitHub Pages interacts with the docs/ folder. For instance, I had to troubleshoot a 404 error by ensuring my repository settings pointed to the correct directory and adding a .nojekyll file. Overcoming this taught me a lot about web hosting and debugging.\n\n\nFuture Application\nAs an M.Sc. Business Analytics student and Software Engineer, these skills are invaluable. I now have a reliable, professional platform to showcase my data science and engineering projects to future employers, and I feel much more confident managing codebases with Git."
+  },
+  {
+    "objectID": "projects/mindcare.html",
+    "href": "projects/mindcare.html",
+    "title": "MindCare 🧠💻",
+    "section": "",
+    "text": "MindCare is a comprehensive mental health platform designed to provide support, assessment, and guidance to individuals seeking mental health assistance."
+  },
+  {
+    "objectID": "projects/mindcare.html#technical-contributions-backend-logic",
+    "href": "projects/mindcare.html#technical-contributions-backend-logic",
+    "title": "MindCare 🧠💻",
+    "section": "🛠️ Technical Contributions & Backend Logic",
+    "text": "🛠️ Technical Contributions & Backend Logic\nI worked closely on the backend architecture of MindCare, focusing on how data is structured and secured within our MongoDB database.\n\nDatabase Schema Design (Models)\nI helped define the schemas that allow the application to handle complex user interactions. Key models I worked with include:\n\nUserResponseModel.js: Managed the logic for storing patient MCQ results, ensuring that mental health assessments are correctly linked to user profiles.\nDrAppointmentModel.js: Structured the data required for the booking system, including professional details and time slots.\nQuestionModel.js: Designed the schema for the dynamic assessment questionnaire."
+  },
+  {
+    "objectID": "projects/mindcare.html#authentication-security",
+    "href": "projects/mindcare.html#authentication-security",
+    "title": "MindCare 🧠💻",
+    "section": "🔐 Authentication & Security",
+    "text": "🔐 Authentication & Security\nI implemented and managed the UserAuth.js middleware, which was critical for the following:\n\nSecuring API Endpoints: Ensured that only authenticated users can access their personal mental health assessment history.\nJWT Management: Handled the generation and verification of JSON Web Tokens (JWT) to maintain secure, persistent user sessions.\nIdentity Verification: Built logic to verify user identities before allowing the booking of appointments with professionals."
+  },
+  {
+    "objectID": "projects/mindcare.html#frontend-integration",
+    "href": "projects/mindcare.html#frontend-integration",
+    "title": "MindCare 🧠💻",
+    "section": "🎨 Frontend Integration",
+    "text": "🎨 Frontend Integration\nOn the client side, I worked with Tailwind CSS to build a responsive and accessible user interface. My key contributions included:\n\nAPI Connectivity: Connected the React frontend components to our Node.js/Express backend APIs to enable real-time data flow.\nCustom Styling: Configured the tailwind.config.js file to establish a consistent, professional color palette and design system across all pages.\nUI Responsiveness: Optimized layouts to ensure the mental health assessment tools work perfectly on both mobile and desktop browsers."
   },
   {
     "objectID": "index.html",
@@ -35,6 +63,13 @@
     "text": "I am Katari Babitha, a motivated software engineer and an M.Sc. Business Analytics student at Dublin City University. I am dedicated to crafting innovative software solutions and continuously enhancing my technical proficiencies.\n\n\n\n\n\n\nNote🎓 Current Academic Status\n\n\n\nM.Sc. Business Analytics | Dublin City University, Ireland | Expected Sep 2026\n\n\n\n\nBefore my Master’s program, I worked at Sotiotech Pvt Ltd. taking on dual responsibilities:\n\nServiceNow Developer: Specialized in designing ITSM solutions and automating workflows.\nHR & Digital Marketing Analyst: Executed digital strategies and content creation to build brand awareness.\n\n\n\n\n\n\n\nSkill Category\nKey Technologies\n\n\n\n\nProgramming\nC, C++, Python, Java, JavaScript\n\n\nData & ML\nNumPy, Pandas, scikit-learn, SciPy\n\n\nTools & Databases\nGit, Azure, MySQL, ServiceNow\n\n\n\n\n\n\nAs an M.Sc. Business Analytics student, my focus is on transforming complex data into actionable strategic insights. I am particularly passionate about:\n\nPredictive Analytics: Leveraging historical data to forecast future market trends and consumer behaviours.\nBusiness Intelligence: Designing intuitive dashboards and visualisations that help stakeholders make informed, data-driven decisions.\nProcess Optimisation: Finding ways to streamline operational workflows and improve business efficiency using advanced analytics.\n\n\n\n\n\n\n\n\n\n\n\n\nTimeframe\nAcademic / Professional Role\nInstitution / Company\n\n\n\n\nMay 2024\nB.Tech in Computer Science & Engineering\nDhanekula Institute of Engineering and Technology\n\n\nSep 2024 - 2025\nServiceNow Developer & HR Analyst\nSotiotech Pvt Ltd.\n\n\nExpected Sep 2026\nM.Sc. in Business Analytics\nDublin City University"
   },
   {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Get In Touch",
+    "section": "",
+    "text": "I am always eager to connect with fellow tech enthusiasts, data scientists, and potential employers. If you have an opportunity or a project you’d like to discuss, please reach out!\n\n📬 Contact Information\n\n\n\nEmail\nkatari.babitha2@mail.dcu.ie\n\n\nLocation\nDublin, Ireland\n\n\nGitHub\ngithub.com/16082003\n\n\nLinkedIn\nLinkedIn Profile\n\n\n\n\n\n🤝 Professional References\n\nTo protect the privacy and security of my mentors and former supervisors, direct contact details are not published on this public portfolio.\n\nI have built strong professional relationships during my academic studies and previous work experiences. I am more than happy to provide comprehensive references upon request.\nMy references include: Academic Faculty from my M.Sc. program at Dublin City University. Professional Supervisors from my past employment and project roles.\nPlease email me directly if you require their full names and contact information for an application or background check."
+  },
+  {
     "objectID": "projects/final_year_project.html",
     "href": "projects/final_year_project.html",
     "title": "Visual Gestures Project",
@@ -54,5 +89,12 @@
     "title": "Visual Gestures Project",
     "section": "Model Classes",
     "text": "Model Classes\nBelow is a demonstration of the classes our Deep Learning model was trained to predict.\n#| label: model-classes\n#| echo: true\nimport matplotlib.pyplot as plt\n\n# Trained word classes\nwords_class = {1:'All_The_Best', 2:'Hi!!', 3: 'I_Love_you', 4: 'No', 5:'Super!!', 6:'Yes'}\n\n# Visualise the classes (Active output for rubric)\nplt.bar(words_class.values(), [1]*len(words_class), color='#2c3e50')\nplt.title(\"Trained Gesture Classes\")\nplt.xticks(rotation=45)\nplt.show()"
+  },
+  {
+    "objectID": "projects/project1.html",
+    "href": "projects/project1.html",
+    "title": "My Projects",
+    "section": "",
+    "text": "Welcome to my portfolio of data analytics and software engineering projects.\n\n\n\n\n\n\n\n\n\n\n\n\nVisual Gestures Project\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMindCare 🧠💻\n\n\nA comprehensive mental health platform for support, assessment, and AI-guided therapy.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]

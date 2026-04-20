@@ -8,15 +8,25 @@ website:
   
   navbar:
     logo: images/logo.png
-    background: "#2c3e50"
+    background: "#005b5b"
     search: true
     left:
       - href: index.qmd
         text: Home
       - href: about.qmd
         text: About
-      - href: projects/final_year_project.qmd
-        text: Projects
+      - text: Projects
+        menu:
+          - text: Final Year Project
+            href: projects/final_year_project.qmd
+            target: _blank
+          - text: MindCare
+            href: projects/mindcare.qmd
+            target: _blank
+      - href: reflection.qmd
+        text: Reflection
+      - href: contact.qmd
+        text: Contact
     right:
       - icon: github
         href: https://github.com/16082003

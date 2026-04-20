@@ -1,0 +1,53 @@
+---
+title: "MindCare 🧠💻"
+description: "A comprehensive mental health platform for support, assessment, and AI-guided therapy."
+---
+
+MindCare is a comprehensive mental health platform designed to provide support, assessment, and guidance to individuals seeking mental health assistance. 
+
+### 🚀 Features
+* **User Authentication:** Sign up, log in, and log out securely. 
+* **Mental Health Assessment:** Take a simple MCQ questionnaire to assess your mental health status. 
+* **Personalized Recommendations:** Receive recommendations based on your assessment results. 
+* **AI Therapist:** Engage in conversations with our trained AI model. 
+* **Appointment Booking:** Book appointments with mental health professionals across India. 
+
+### 🛠️ Tools & Technologies Used
+
+| Tool / Technology | What It Was Used For |
+| :--- | :--- |
+| **MongoDB** | Database for storing user information, assessments, and appointments. |
+| **Express.js** | Backend web application framework for building the RESTful API. |
+| **React** | Frontend library for building the dynamic user interface. |
+| **Node.js** | JavaScript runtime environment for executing the backend server. |
+| **Tailwind CSS** | Utility-first CSS framework for rapid, responsive frontend styling. |
+| **PALM LLM (text-bison-001)** | AI model integrated to power the conversational AI Therapist feature. |
+| **Google MakerSuite** | Used to tune and train the legacy PaLM model on custom data. |
+| **Git / GitHub** | Version control and collaborative repository management. |
+
+## 🛠️ Technical Contributions & Backend Logic
+
+I worked closely on the backend architecture of MindCare, focusing on how data is structured and secured within our MongoDB database. 
+
+### Database Schema Design (Models)
+I helped define the schemas that allow the application to handle complex user interactions. Key models I worked with include:
+
+* **`UserResponseModel.js`**: Managed the logic for storing patient MCQ results, ensuring that mental health assessments are correctly linked to user profiles.
+* **`DrAppointmentModel.js`**: Structured the data required for the booking system, including professional details and time slots.
+* **`QuestionModel.js`**: Designed the schema for the dynamic assessment questionnaire.
+
+## 🔐 Authentication & Security
+
+I implemented and managed the `UserAuth.js` middleware, which was critical for the following:
+
+* **Securing API Endpoints:** Ensured that only authenticated users can access their personal mental health assessment history.
+* **JWT Management:** Handled the generation and verification of JSON Web Tokens (JWT) to maintain secure, persistent user sessions.
+* **Identity Verification:** Built logic to verify user identities before allowing the booking of appointments with professionals.
+
+## 🎨 Frontend Integration
+
+On the client side, I worked with **Tailwind CSS** to build a responsive and accessible user interface. My key contributions included:
+
+* **API Connectivity:** Connected the React frontend components to our Node.js/Express backend APIs to enable real-time data flow.
+* **Custom Styling:** Configured the `tailwind.config.js` file to establish a consistent, professional color palette and design system across all pages.
+* **UI Responsiveness:** Optimized layouts to ensure the mental health assessment tools work perfectly on both mobile and desktop browsers.

@@ -1,0 +1,16 @@
+---
+title: "Reflection"
+---
+
+### Key Learnings
+Throughout this module, I have significantly expanded my technical skill set. I learned how to build and structure a professional web portfolio using Quarto, and how to seamlessly integrate executable Python code into my project pages. 
+
+Here is a great overview from the creators of Quarto that summarizes the core concepts of this framework:
+
+{{< video https://www.youtube.com/watch?v=_f3latmOhew >}}
+
+### Challenges Overcome
+One of the main challenges I faced was navigating the deployment process and understanding how GitHub Pages interacts with the `docs/` folder. For instance, I had to troubleshoot a 404 error by ensuring my repository settings pointed to the correct directory and adding a `.nojekyll` file. Overcoming this taught me a lot about web hosting and debugging.
+
+### Future Application
+As an M.Sc. Business Analytics student and Software Engineer, these skills are invaluable. I now have a reliable, professional platform to showcase my data science and engineering projects to future employers, and I feel much more confident managing codebases with Git.
